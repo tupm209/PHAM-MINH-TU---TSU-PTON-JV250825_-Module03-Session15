@@ -73,7 +73,6 @@ public class ProductManager {
                 boolean rs = call.executeUpdate() > 0;
                 if(rs){
                     System.out.println("Thêm mới sản phẩm thành công");
-                    products.add(product);
                     conn.commit();
                 }
             }
